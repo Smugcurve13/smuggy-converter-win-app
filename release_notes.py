@@ -4,6 +4,13 @@ import argparse
 
 
 NOTES = {
+    "1.6.5": {
+        "NEW": [],
+        "CHANGED": [
+            "Updated yt-dlp core to v2026.12.06.",
+        ],
+        "FIXED": [],
+    },
     "1.6.4": {
         "NEW": [],
         "CHANGED": [
